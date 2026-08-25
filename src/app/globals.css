@@ -1,0 +1,310 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==========================================================================
+   Design tokens
+   --------------------------------------------------------------------------
+   Two surface scopes: dark (default) and light. Every semantic token exists in
+   BOTH, so a component written once is correct in either context. Sections opt
+   in with `data-surface="light"`. Never hardcode a hex outside this block, and
+   never dim text with `opacity` — that is what --content-secondary/tertiary are
+   for, and unlike opacity they are contrast-verified (see scripts/check-contrast.mjs).
+   ========================================================================== */
+
+/* Colour tokens are stored as space-separated RGB channels, not hex.
+   That is what lets Tailwind's alpha modifiers work on them — `bg-surface/85`
+   compiles to `rgb(var(--surface) / 0.85)`. With a hex value Tailwind silently
+   drops the declaration, which is how the sticky header ends up transparent and
+   its light text lands on a light page. */
+:root,
+[data-surface='dark'] {
+  color-scheme: dark;
+
+  --surface: 11 13 18;
+  --surface-sunken: 7 8 11;
+  --surface-raised: 18 21 29;
+  --surface-overlay: 25 29 39;
+  --surface-inverse: 246 247 249;
+
+  --content: 242 244 248;
+  --content-secondary: 174 183 199;
+  --content-tertiary: 139 150 170;
+  --content-inverse: 11 13 18;
+  --content-on-accent: 255 255 255;
+
+  --stroke: rgba(255, 255, 255, 0.08);
+  --stroke-strong: rgba(255, 255, 255, 0.16);
+  --stroke-accent: rgba(138, 162, 255, 0.42);
+
+  --accent: 58 91 255;
+  --accent-text: 138 162 255;
+  --accent-hover: 42 70 230;
+  --accent-soft: rgba(58, 91, 255, 0.16);
+
+  --signal-live: 75 227 196;
+  --signal-warn: 255 180 84;
+
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.4), 0 12px 32px -12px rgba(0, 0, 0, 0.7);
+  --shadow-lift: 0 2px 4px rgba(0, 0, 0, 0.4), 0 28px 60px -20px rgba(0, 0, 0, 0.8);
+  --shadow-device: 0 32px 64px -24px rgba(0, 0, 0, 0.75), 0 8px 20px -8px rgba(0, 0, 0, 0.6);
+}
+
+[data-surface='light'] {
+  color-scheme: light;
+
+  --surface: 246 247 249;
+  --surface-sunken: 236 238 243;
+  --surface-raised: 255 255 255;
+  --surface-overlay: 255 255 255;
+  --surface-inverse: 11 13 18;
+
+  --content: 11 13 18;
+  --content-secondary: 75 85 102;
+  --content-tertiary: 91 102 121;
+  --content-inverse: 242 244 248;
+  --content-on-accent: 255 255 255;
+
+  --stroke: rgba(11, 13, 18, 0.1);
+  --stroke-strong: rgba(11, 13, 18, 0.2);
+  --stroke-accent: rgba(36, 64, 214, 0.35);
+
+  --accent: 47 76 245;
+  --accent-text: 36 64 214;
+  --accent-hover: 32 54 190;
+  --accent-soft: rgba(47, 76, 245, 0.1);
+
+  --shadow-card: 0 1px 2px rgba(11, 13, 18, 0.06), 0 12px 28px -14px rgba(11, 13, 18, 0.18);
+  --shadow-lift: 0 2px 6px rgba(11, 13, 18, 0.07), 0 28px 56px -22px rgba(11, 13, 18, 0.26);
+  --shadow-device: 0 30px 60px -24px rgba(11, 13, 18, 0.3), 0 8px 18px -8px rgba(11, 13, 18, 0.16);
+}
+
+:root {
+  --shell-max: 84rem;
+  --gutter: 1.25rem;
+  --section-gap: 5rem;
+  --header-h: 4.25rem;
+}
+
+@media (min-width: 640px) {
+  :root {
+    --gutter: 2rem;
+    --section-gap: 6.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --gutter: 3rem;
+    --section-gap: 8.5rem;
+    --header-h: 4.75rem;
+  }
+}
+
+@layer base {
+  * {
+    border-color: var(--stroke);
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+    /* Anything targeted by an in-page anchor clears the sticky header. */
+    scroll-padding-top: calc(var(--header-h) + 1.5rem);
+  }
+
+  body {
+    background-color: rgb(var(--surface));
+    color: rgb(var(--content));
+    font-family: var(--font-text), Inter, system-ui, sans-serif;
+    font-feature-settings: 'cv11', 'ss01';
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display), Manrope, system-ui, sans-serif;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  /* One visible, high-contrast focus ring for the whole site. */
+  :focus-visible {
+    outline: 2px solid rgb(var(--accent-text));
+    outline-offset: 3px;
+    border-radius: 0.35rem;
+  }
+
+  ::selection {
+    background: rgb(var(--accent));
+    color: rgb(var(--content-on-accent));
+  }
+
+  /* Images never stretch, never overflow. */
+  img,
+  svg,
+  video {
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+@layer components {
+  .shell {
+    width: 100%;
+    max-width: var(--shell-max);
+    margin-inline: auto;
+    padding-inline: var(--gutter);
+  }
+
+  .shell-wide {
+    width: 100%;
+    max-width: 110rem;
+    margin-inline: auto;
+    padding-inline: var(--gutter);
+  }
+
+  .section {
+    padding-block: var(--section-gap);
+  }
+
+  /* Subtle atmospheric depth for dark sections — replaces v1's 13 empty divs. */
+  .aurora {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    mask-image: linear-gradient(to bottom, black 0%, black 62%, transparent 100%);
+  }
+
+  .aurora::before,
+  .aurora::after {
+    content: '';
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(90px);
+  }
+
+  .aurora::before {
+    width: 46rem;
+    height: 46rem;
+    top: -22rem;
+    left: -12rem;
+    background: radial-gradient(circle, rgba(58, 91, 255, 0.3) 0%, transparent 68%);
+  }
+
+  .aurora::after {
+    width: 34rem;
+    height: 34rem;
+    top: -8rem;
+    right: -10rem;
+    background: radial-gradient(circle, rgba(75, 227, 196, 0.14) 0%, transparent 68%);
+  }
+
+  /* Fine grid, drawn once as a gradient rather than a DOM element. */
+  .grid-field {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image: linear-gradient(var(--stroke) 1px, transparent 1px),
+      linear-gradient(90deg, var(--stroke) 1px, transparent 1px);
+    background-size: 4.5rem 4.5rem;
+    mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, black 10%, transparent 75%);
+  }
+
+  .noise {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.035;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  .hairline {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--stroke-strong) 18%, var(--stroke-strong) 82%, transparent);
+  }
+
+  /* Demo card: pan down the full-page capture on hover instead of zooming.
+     `--travel` is computed per card from the asset's real dimensions. */
+  .demo-card-pan {
+    transform: translate3d(0, 0, 0);
+    transition: transform 2600ms cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: transform;
+  }
+
+  .demo-card:hover .demo-card-pan,
+  .demo-card:focus-within .demo-card-pan {
+    transform: translate3d(0, var(--travel, 0), 0);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .demo-card-pan,
+    .demo-card:hover .demo-card-pan,
+    .demo-card:focus-within .demo-card-pan {
+      transform: none;
+      transition: none;
+    }
+  }
+}
+
+@layer utilities {
+  /* Reveal-on-scroll without a JS style-writer: the observer only toggles a class. */
+  .reveal {
+    opacity: 0;
+    transform: translate3d(0, 16px, 0);
+    transition:
+      opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+      transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    transition-delay: var(--reveal-delay, 0ms);
+    will-change: opacity, transform;
+  }
+
+  .reveal.is-visible {
+    opacity: 1;
+    transform: none;
+  }
+
+  .text-gradient {
+    background: linear-gradient(180deg, rgb(var(--content)) 30%, rgb(var(--content) / 0.55));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .scrollbar-none {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}

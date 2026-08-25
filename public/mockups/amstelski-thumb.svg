@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img">
+<rect x="0" y="0" width="1600" height="1000" rx="0" fill="#f7f8fa"/>
+<rect x="0" y="0" width="1600" height="76" rx="0" fill="#ffffff"/><rect x="0" y="75" width="1600" height="1" rx="0" fill="#e2e8f0"/><rect x="56" y="26" width="24" height="24" rx="7" fill="#3a5bff"/><text x="90" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="19" font-weight="700" fill="#0f172a" text-anchor="start" letter-spacing="-0.3">AmstelSki</text><rect x="1383" y="20" width="161" height="36" rx="10" fill="#3a5bff"/><text x="1463.5" y="43" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#fff" text-anchor="middle">Підібрати тур</text><text x="1310.2" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#64748b" text-anchor="start">Блог</text><text x="1186" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#64748b" text-anchor="start">Спорядження</text><text x="1094.6" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#64748b" text-anchor="start">Курорти</text><text x="1027.8" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#64748b" text-anchor="start">Тури</text><rect x="0" y="76" width="1600" height="520" rx="0" fill="#f7f8fa"/><rect x="56" y="150" width="132" height="30" rx="15" fill="#e8ecff"/><text x="70" y="172" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#3a5bff" text-anchor="start" letter-spacing="1.2">SKI-ТУРИ 2026</text><text x="56" y="268" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="54" font-weight="700" fill="#0f172a" text-anchor="start" letter-spacing="-1.6">Сезон, який</text><text x="56" y="330" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="54" font-weight="700" fill="#0f172a" text-anchor="start" letter-spacing="-1.6">варто спланувати</text><text x="56" y="376" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="18" font-weight="400" fill="#64748b" text-anchor="start">Пакетні ski-тури по Альпах: переліт, готель, ski-pass — однією ціною.</text><rect x="56" y="422" width="179.5" height="52" rx="12" fill="#3a5bff"/><text x="145.75" y="455" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">Підібрати тур</text><rect x="251.5" y="422" width="150" height="52" rx="12" fill="none" stroke="#e2e8f0" stroke-width="1.5"/><text x="326.5" y="455" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#64748b" text-anchor="middle">···</text>
+  <defs>
+    <linearGradient id="art185160" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dbe3ff"/>
+      <stop offset="100%" stop-color="#c3d0f7"/>
+    </linearGradient>
+    <clipPath id="art185160c"><rect x="804.48" y="152" width="739.52" height="368" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#art185160c)">
+    <rect x="804.48" y="152" width="739.52" height="368" rx="20" fill="url(#art185160)"/>
+    <circle cx="1275.52170112" cy="405.748512" r="118.193504" fill="#ffffff" opacity="0.335984"/><circle cx="1213.49963776" cy="325.46784" r="132.219824" fill="#3a5bff" opacity="0.31331359999999997"/><circle cx="972.16468096" cy="434.45251199999996" r="160.599248" fill="#ffffff" opacity="0.268008"/>
+  </g><rect x="0" y="596" width="1600" height="404" rx="0" fill="#ffffff"/><rect x="56" y="636" width="477.3333333333333" height="364" rx="16" fill="#f7f8fa"/>
+  <defs>
+    <linearGradient id="art611880" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dbe3ff"/>
+      <stop offset="100%" stop-color="#c3d0f7"/>
+    </linearGradient>
+    <clipPath id="art611880c"><rect x="57" y="637" width="475.3333333333333" height="294" rx="15"/></clipPath>
+  </defs>
+  <g clip-path="url(#art611880c)">
+    <rect x="57" y="637" width="475.3333333333333" height="294" rx="15" fill="url(#art611880)"/>
+    <circle cx="180.51821866666668" cy="696.378592" r="80.720934" fill="#ffffff" opacity="0.2387312"/><circle cx="391.9968706666666" cy="838.493488" r="115.33149599999999" fill="#3a5bff" opacity="0.3287952"/><circle cx="407.4775266666667" cy="837.390988" r="111.427764" fill="#ffffff" opacity="0.3373328"/>
+  </g><rect x="561.3333333333333" y="636" width="477.3333333333333" height="364" rx="16" fill="#f7f8fa"/>
+  <defs>
+    <linearGradient id="art720770" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dbe3ff"/>
+      <stop offset="100%" stop-color="#c3d0f7"/>
+    </linearGradient>
+    <clipPath id="art720770c"><rect x="562.3333333333333" y="637" width="475.3333333333333" height="294" rx="15"/></clipPath>
+  </defs>
+  <g clip-path="url(#art720770c)">
+    <rect x="562.3333333333333" y="637" width="475.3333333333333" height="294" rx="15" fill="url(#art720770)"/>
+    <circle cx="705.64158" cy="726.888736" r="81.62322" fill="#ffffff" opacity="0.2252896"/><circle cx="819.7643599999999" cy="770.865256" r="106.959552" fill="#3a5bff" opacity="0.2906064"/><circle cx="739.126912" cy="826.022008" r="98.50646400000001" fill="#ffffff" opacity="0.3524944"/>
+  </g><rect x="1066.6666666666665" y="636" width="477.3333333333333" height="364" rx="16" fill="#f7f8fa"/>
+  <defs>
+    <linearGradient id="art798240" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dbe3ff"/>
+      <stop offset="100%" stop-color="#c3d0f7"/>
+    </linearGradient>
+    <clipPath id="art798240c"><rect x="1067.6666666666665" y="637" width="475.3333333333333" height="294" rx="15"/></clipPath>
+  </defs>
+  <g clip-path="url(#art798240c)">
+    <rect x="1067.6666666666665" y="637" width="475.3333333333333" height="294" rx="15" fill="url(#art798240)"/>
+    <circle cx="1391.1785333333332" cy="737.767324" r="149.262036" fill="#ffffff" opacity="0.3323088"/><circle cx="1398.1402653333332" cy="700.1976520000001" r="134.200122" fill="#3a5bff" opacity="0.292128"/><circle cx="1227.1999413333333" cy="782.451208" r="81.116952" fill="#ffffff" opacity="0.36732319999999996"/>
+  </g>
+</svg>

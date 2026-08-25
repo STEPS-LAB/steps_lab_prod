@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img">
+<rect x="0" y="0" width="1600" height="1000" rx="0" fill="#f7f8fa"/>
+<rect x="0" y="0" width="1600" height="1000" rx="0" fill="#f7f8fa"/><rect x="0" y="0" width="1600" height="76" rx="0" fill="#ffffff"/><rect x="0" y="75" width="1600" height="1" rx="0" fill="#e2e8f0"/><rect x="56" y="26" width="24" height="24" rx="7" fill="#3a5bff"/><text x="90" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="19" font-weight="700" fill="#0f172a" text-anchor="start" letter-spacing="-0.3">Autocast</text><rect x="1455" y="20" width="89" height="36" rx="10" fill="#3a5bff"/><text x="1499.5" y="43" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#fff" text-anchor="middle">Кошик</text><text x="1357.6" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#64748b" text-anchor="start">Про нас</text><text x="1266.1999999999998" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#64748b" text-anchor="start">Послуги</text><text x="1174.7999999999997" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#64748b" text-anchor="start">Магазин</text><rect x="0" y="76" width="1600" height="548.96" rx="0" fill="#f7f8fa"/><text x="56" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="30" font-weight="700" fill="#0f172a" text-anchor="start" letter-spacing="-0.8">Магазин · 4 605 товарів</text><rect x="56" y="184" width="354" height="410.64" rx="16" fill="#ffffff"/>
+  <defs>
+    <linearGradient id="art286290" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dbe3ff"/>
+      <stop offset="100%" stop-color="#c3d0f7"/>
+    </linearGradient>
+    <clipPath id="art286290c"><rect x="66" y="194" width="334" height="254.88" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#art286290c)">
+    <rect x="66" y="194" width="334" height="254.88" rx="12" fill="url(#art286290)"/>
+    <circle cx="318.98763199999996" cy="289.09878656" r="83.5853472" fill="#ffffff" opacity="0.3742192"/><circle cx="210.68545999999998" cy="353.80874048" r="94.58698752" fill="#3a5bff" opacity="0.3399152"/><circle cx="217.621304" cy="252.01374656000002" r="130.24826783999998" fill="#ffffff" opacity="0.3648528"/>
+  </g><rect x="72" y="466.88" width="219.48" height="9" rx="4" fill="#e2e8f0"/><text x="72" y="506.88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#0f172a" text-anchor="start">1,950 ₴</text><rect x="354" y="486.88" width="40" height="28" rx="8" fill="#e8ecff"/><text x="374" y="505.88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#3a5bff" text-anchor="middle">+</text><rect x="434" y="184" width="354" height="410.64" rx="16" fill="#ffffff"/>
+  <defs>
+    <linearGradient id="art932310" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dbe3ff"/>
+      <stop offset="100%" stop-color="#c3d0f7"/>
+    </linearGradient>
+    <clipPath id="art932310c"><rect x="444" y="194" width="334" height="254.88" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#art932310c)">
+    <rect x="444" y="194" width="334" height="254.88" rx="12" fill="url(#art932310)"/>
+    <circle cx="533.136584" cy="378.86293472" r="90.55427616" fill="#ffffff" opacity="0.3596592"/><circle cx="604.2966200000001" cy="370.16133152" r="117.3939048" fill="#3a5bff" opacity="0.2950544"/><circle cx="559.012232" cy="302.6069168" r="85.22702928" fill="#ffffff" opacity="0.2372"/>
+  </g><rect x="450" y="466.88" width="219.48" height="9" rx="4" fill="#e2e8f0"/><text x="450" y="506.88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#0f172a" text-anchor="start">3,100 ₴</text><rect x="732" y="486.88" width="40" height="28" rx="8" fill="#e8ecff"/><text x="752" y="505.88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#3a5bff" text-anchor="middle">+</text><rect x="812" y="184" width="354" height="410.64" rx="16" fill="#ffffff"/>
+  <defs>
+    <linearGradient id="art87730" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dbe3ff"/>
+      <stop offset="100%" stop-color="#c3d0f7"/>
+    </linearGradient>
+    <clipPath id="art87730c"><rect x="822" y="194" width="334" height="254.88" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#art87730c)">
+    <rect x="822" y="194" width="334" height="254.88" rx="12" fill="url(#art87730)"/>
+    <circle cx="914.272844" cy="351.52399616" r="100.31643504" fill="#ffffff" opacity="0.314944"/><circle cx="918.194672" cy="252.87778975999998" r="129.23741375999998" fill="#3a5bff" opacity="0.3467888"/><circle cx="999.08012" cy="337.2833408" r="73.1594808" fill="#ffffff" opacity="0.351368"/>
+  </g><rect x="828" y="466.88" width="219.48" height="9" rx="4" fill="#e2e8f0"/><text x="828" y="506.88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#0f172a" text-anchor="start">3,150 ₴</text><rect x="1110" y="486.88" width="40" height="28" rx="8" fill="#e8ecff"/><text x="1130" y="505.88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#3a5bff" text-anchor="middle">+</text><rect x="1190" y="184" width="354" height="410.64" rx="16" fill="#ffffff"/>
+  <defs>
+    <linearGradient id="art155840" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dbe3ff"/>
+      <stop offset="100%" stop-color="#c3d0f7"/>
+    </linearGradient>
+    <clipPath id="art155840c"><rect x="1200" y="194" width="334" height="254.88" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#art155840c)">
+    <rect x="1200" y="194" width="334" height="254.88" rx="12" fill="url(#art155840)"/>
+    <circle cx="1376.514992" cy="307.80493952" r="126.81962207999999" fill="#ffffff" opacity="0.3435488"/><circle cx="1314.497204" cy="307.56790112" r="106.26380495999999" fill="#3a5bff" opacity="0.3415232"/><circle cx="1275.501368" cy="317.7238496" r="84.32322479999999" fill="#ffffff" opacity="0.227384"/>
+  </g><rect x="1206" y="466.88" width="219.48" height="9" rx="4" fill="#e2e8f0"/><text x="1206" y="506.88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#0f172a" text-anchor="start">1,350 ₴</text><rect x="1488" y="486.88" width="40" height="28" rx="8" fill="#e8ecff"/><text x="1508" y="505.88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#3a5bff" text-anchor="middle">+</text><rect x="0" y="576" width="1600" height="548.96" rx="0" fill="#f7f8fa"/><text x="56" y="648" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="30" font-weight="700" fill="#0f172a" text-anchor="start" letter-spacing="-0.8"></text><rect x="56" y="684" width="354" height="410.64" rx="16" fill="#ffffff"/>
+  <defs>
+    <linearGradient id="art181840" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dbe3ff"/>
+      <stop offset="100%" stop-color="#c3d0f7"/>
+    </linearGradient>
+    <clipPath id="art181840c"><rect x="66" y="694" width="334" height="254.88" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#art181840c)">
+    <rect x="66" y="694" width="334" height="254.88" rx="12" fill="url(#art181840)"/>
+    <circle cx="202.71956" cy="817.89054112" r="108.91557647999998" fill="#ffffff" opacity="0.3196272"/><circle cx="201.996116" cy="850.04671168" r="122.66456832" fill="#3a5bff" opacity="0.37657280000000004"/><circle cx="253.903724" cy="753.6011392" r="103.81925087999998" fill="#ffffff" opacity="0.2536288"/>
+  </g><rect x="72" y="966.88" width="219.48" height="9" rx="4" fill="#e2e8f0"/><text x="72" y="1006.88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#0f172a" text-anchor="start">3,000 ₴</text><rect x="354" y="986.88" width="40" height="28" rx="8" fill="#e8ecff"/><text x="374" y="1005.88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#3a5bff" text-anchor="middle">+</text><rect x="434" y="684" width="354" height="410.64" rx="16" fill="#ffffff"/>
+  <defs>
+    <linearGradient id="art42690" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dbe3ff"/>
+      <stop offset="100%" stop-color="#c3d0f7"/>
+    </linearGradient>
+    <clipPath id="art42690c"><rect x="444" y="694" width="334" height="254.88" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#art42690c)">
+    <rect x="444" y="694" width="334" height="254.88" rx="12" fill="url(#art42690)"/>
+    <circle cx="632.28248" cy="820.0177696000001" r="65.82964175999999" fill="#ffffff" opacity="0.2304896"/><circle cx="518.872112" cy="764.69300704" r="73.775016" fill="#3a5bff" opacity="0.2955568"/><circle cx="569.619404" cy="797.7820384" r="108.76876560000001" fill="#ffffff" opacity="0.3713344"/>
+  </g><rect x="450" y="966.88" width="219.48" height="9" rx="4" fill="#e2e8f0"/><text x="450" y="1006.88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#0f172a" text-anchor="start">2,250 ₴</text><rect x="732" y="986.88" width="40" height="28" rx="8" fill="#e8ecff"/><text x="752" y="1005.88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#3a5bff" text-anchor="middle">+</text><rect x="812" y="684" width="354" height="410.64" rx="16" fill="#ffffff"/>
+  <defs>
+    <linearGradient id="art543280" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dbe3ff"/>
+      <stop offset="100%" stop-color="#c3d0f7"/>
+    </linearGradient>
+    <clipPath id="art543280c"><rect x="822" y="694" width="334" height="254.88" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#art543280c)">
+    <rect x="822" y="694" width="334" height="254.88" rx="12" fill="url(#art543280)"/>
+    <circle cx="1008.0199640000001" cy="878.92716448" r="63.40802688" fill="#ffffff" opacity="0.2619008"/><circle cx="890.589572" cy="767.23772896" r="76.52542607999999" fill="#3a5bff" opacity="0.2639184"/><circle cx="1081.622876" cy="877.85972704" r="112.51626624" fill="#ffffff" opacity="0.297744"/>
+  </g><rect x="828" y="966.88" width="219.48" height="9" rx="4" fill="#e2e8f0"/><text x="828" y="1006.88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#0f172a" text-anchor="start">1,700 ₴</text><rect x="1110" y="986.88" width="40" height="28" rx="8" fill="#e8ecff"/><text x="1130" y="1005.88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#3a5bff" text-anchor="middle">+</text><rect x="1190" y="684" width="354" height="410.64" rx="16" fill="#ffffff"/>
+  <defs>
+    <linearGradient id="art319080" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dbe3ff"/>
+      <stop offset="100%" stop-color="#c3d0f7"/>
+    </linearGradient>
+    <clipPath id="art319080c"><rect x="1200" y="694" width="334" height="254.88" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#art319080c)">
+    <rect x="1200" y="694" width="334" height="254.88" rx="12" fill="url(#art319080)"/>
+    <circle cx="1340.000108" cy="894.7689760000001" r="100.70945999999999" fill="#ffffff" opacity="0.3619456"/><circle cx="1358.979992" cy="867.4407424" r="128.68228512" fill="#3a5bff" opacity="0.2521104"/><circle cx="1353.288632" cy="748.19360512" r="58.257411839999996" fill="#ffffff" opacity="0.3285232"/>
+  </g><rect x="1206" y="966.88" width="219.48" height="9" rx="4" fill="#e2e8f0"/><text x="1206" y="1006.88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#0f172a" text-anchor="start">3,100 ₴</text><rect x="1488" y="986.88" width="40" height="28" rx="8" fill="#e8ecff"/><text x="1508" y="1005.88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#3a5bff" text-anchor="middle">+</text>
+</svg>

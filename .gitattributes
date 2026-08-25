@@ -1,0 +1,17 @@
+# Normalise line endings in the repository so a Windows checkout and a Linux
+# build container produce identical files. Without this, every file committed
+# from Windows shows up as fully rewritten on the next Linux checkout.
+* text=auto eol=lf
+
+# Binary assets must never be touched.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.avif binary
+*.ico binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary
+*.pdf binary

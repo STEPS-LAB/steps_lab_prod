@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img">
+<rect x="0" y="0" width="1600" height="1000" rx="0" fill="#f7f8fa"/>
+<rect x="0" y="0" width="1600" height="76" rx="0" fill="#ffffff"/><rect x="0" y="75" width="1600" height="1" rx="0" fill="#e2e8f0"/><rect x="56" y="26" width="24" height="24" rx="7" fill="#3a5bff"/><text x="90" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="19" font-weight="700" fill="#0f172a" text-anchor="start" letter-spacing="-0.3">Meridian Group</text><rect x="1410" y="20" width="134" height="36" rx="10" fill="#3a5bff"/><text x="1477" y="43" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#fff" text-anchor="middle">Звʼязатися</text><text x="1304.4" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#64748b" text-anchor="start">Контакти</text><text x="1213" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#64748b" text-anchor="start">Карʼєра</text><text x="1121.6" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#64748b" text-anchor="start">Проєкти</text><text x="1021.9999999999999" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#64748b" text-anchor="start">Напрямки</text><text x="922.3999999999999" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#64748b" text-anchor="start">Компанія</text><rect x="0" y="76" width="1600" height="520" rx="0" fill="#f7f8fa"/><rect x="56" y="150" width="172" height="30" rx="15" fill="#e8ecff"/><text x="70" y="172" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#3a5bff" text-anchor="start" letter-spacing="1.2">КОРПОРАТИВНИЙ САЙТ</text><text x="56" y="268" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="54" font-weight="700" fill="#0f172a" text-anchor="start" letter-spacing="-1.6">Промислова група</text><text x="56" y="330" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="54" font-weight="700" fill="#0f172a" text-anchor="start" letter-spacing="-1.6">з 1998 року</text><text x="56" y="376" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="18" font-weight="400" fill="#64748b" text-anchor="start">Чотири напрямки, дев'ять майданчиків, один центр компетенцій.</text><rect x="56" y="422" width="151" height="52" rx="12" fill="#3a5bff"/><text x="131.5" y="455" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">Звʼязатися</text><rect x="223" y="422" width="150" height="52" rx="12" fill="none" stroke="#e2e8f0" stroke-width="1.5"/><text x="298" y="455" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#64748b" text-anchor="middle">···</text>
+  <defs>
+    <linearGradient id="art636440" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dbe3ff"/>
+      <stop offset="100%" stop-color="#c3d0f7"/>
+    </linearGradient>
+    <clipPath id="art636440c"><rect x="804.48" y="152" width="739.52" height="368" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#art636440c)">
+    <rect x="804.48" y="152" width="739.52" height="368" rx="20" fill="url(#art636440)"/>
+    <circle cx="1177.83850432" cy="413.218176" r="114.097664" fill="#ffffff" opacity="0.2760896"/><circle cx="1027.71742336" cy="363.052416" r="157.34465600000001" fill="#3a5bff" opacity="0.27724"/><circle cx="1062.07404352" cy="259.954272" r="103.72999999999999" fill="#ffffff" opacity="0.2742656"/>
+  </g><rect x="0" y="596" width="1600" height="404" rx="0" fill="#ffffff"/><rect x="56" y="636" width="477.3333333333333" height="364" rx="16" fill="#f7f8fa"/>
+  <defs>
+    <linearGradient id="art594210" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dbe3ff"/>
+      <stop offset="100%" stop-color="#c3d0f7"/>
+    </linearGradient>
+    <clipPath id="art594210c"><rect x="57" y="637" width="475.3333333333333" height="294" rx="15"/></clipPath>
+  </defs>
+  <g clip-path="url(#art594210c)">
+    <rect x="57" y="637" width="475.3333333333333" height="294" rx="15" fill="url(#art594210)"/>
+    <circle cx="410.05003066666666" cy="761.212648" r="142.02698999999998" fill="#ffffff" opacity="0.2863952"/><circle cx="205.13097866666666" cy="869.347612" r="131.30892599999999" fill="#3a5bff" opacity="0.3123872"/><circle cx="379.72471466666667" cy="849.200968" r="87.622584" fill="#ffffff" opacity="0.3057984"/>
+  </g><rect x="561.3333333333333" y="636" width="477.3333333333333" height="364" rx="16" fill="#f7f8fa"/>
+  <defs>
+    <linearGradient id="art803230" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dbe3ff"/>
+      <stop offset="100%" stop-color="#c3d0f7"/>
+    </linearGradient>
+    <clipPath id="art803230c"><rect x="562.3333333333333" y="637" width="475.3333333333333" height="294" rx="15"/></clipPath>
+  </defs>
+  <g clip-path="url(#art803230c)">
+    <rect x="562.3333333333333" y="637" width="475.3333333333333" height="294" rx="15" fill="url(#art803230)"/>
+    <circle cx="852.0632599999999" cy="869.876812" r="149.094456" fill="#ffffff" opacity="0.3153536"/><circle cx="732.4475279999999" cy="845.397784" r="137.920398" fill="#3a5bff" opacity="0.3592576"/><circle cx="806.776352" cy="743.63086" r="105.71328600000001" fill="#ffffff" opacity="0.3688416"/>
+  </g><rect x="1066.6666666666665" y="636" width="477.3333333333333" height="364" rx="16" fill="#f7f8fa"/>
+  <defs>
+    <linearGradient id="art529500" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dbe3ff"/>
+      <stop offset="100%" stop-color="#c3d0f7"/>
+    </linearGradient>
+    <clipPath id="art529500c"><rect x="1067.6666666666665" y="637" width="475.3333333333333" height="294" rx="15"/></clipPath>
+  </defs>
+  <g clip-path="url(#art529500c)">
+    <rect x="1067.6666666666665" y="637" width="475.3333333333333" height="294" rx="15" fill="url(#art529500)"/>
+    <circle cx="1437.7545453333332" cy="858.437272" r="83.47277399999999" fill="#ffffff" opacity="0.30724"/><circle cx="1277.6803413333332" cy="731.187604" r="149.75948400000001" fill="#3a5bff" opacity="0.2799312"/><circle cx="1224.4449093333333" cy="753.163516" r="143.57489999999999" fill="#ffffff" opacity="0.2692192"/>
+  </g>
+</svg>

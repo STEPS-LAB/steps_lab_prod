@@ -1,0 +1,262 @@
+{
+  "ribas-karpaty": {
+    "desktop": {
+      "src": "/mockups/ribas-karpaty-desktop.svg",
+      "width": 1600,
+      "height": 3018
+    },
+    "mobile": {
+      "src": "/mockups/ribas-karpaty-mobile.svg",
+      "width": 390,
+      "height": 2374
+    },
+    "thumb": {
+      "src": "/mockups/ribas-karpaty-thumb.svg",
+      "width": 1600,
+      "height": 1000
+    },
+    "hero": {
+      "src": "/mockups/ribas-karpaty-hero.svg",
+      "width": 2400,
+      "height": 1350
+    },
+    "shots": [
+      {
+        "src": "/mockups/ribas-karpaty-shot-1.svg",
+        "width": 1600,
+        "height": 1000,
+        "kind": "booking"
+      },
+      {
+        "src": "/mockups/ribas-karpaty-shot-2.svg",
+        "width": 1600,
+        "height": 1000,
+        "kind": "catalog"
+      },
+      {
+        "src": "/mockups/ribas-karpaty-shot-3.svg",
+        "width": 1600,
+        "height": 1000,
+        "kind": "analytics"
+      }
+    ]
+  },
+  "amstelski": {
+    "desktop": {
+      "src": "/mockups/amstelski-desktop.svg",
+      "width": 1600,
+      "height": 3018
+    },
+    "mobile": {
+      "src": "/mockups/amstelski-mobile.svg",
+      "width": 390,
+      "height": 2374
+    },
+    "thumb": {
+      "src": "/mockups/amstelski-thumb.svg",
+      "width": 1600,
+      "height": 1000
+    }
+  },
+  "chudodievo": {
+    "desktop": {
+      "src": "/mockups/chudodievo-desktop.svg",
+      "width": 1600,
+      "height": 2870
+    },
+    "mobile": {
+      "src": "/mockups/chudodievo-mobile.svg",
+      "width": 390,
+      "height": 2374
+    },
+    "thumb": {
+      "src": "/mockups/chudodievo-thumb.svg",
+      "width": 1600,
+      "height": 1000
+    }
+  },
+  "kosmodent": {
+    "desktop": {
+      "src": "/mockups/kosmodent-desktop.svg",
+      "width": 1600,
+      "height": 2522
+    },
+    "mobile": {
+      "src": "/mockups/kosmodent-mobile.svg",
+      "width": 390,
+      "height": 2374
+    },
+    "thumb": {
+      "src": "/mockups/kosmodent-thumb.svg",
+      "width": 1600,
+      "height": 1000
+    }
+  },
+  "asklepiy": {
+    "desktop": {
+      "src": "/mockups/asklepiy-desktop.svg",
+      "width": 1600,
+      "height": 2522
+    },
+    "mobile": {
+      "src": "/mockups/asklepiy-mobile.svg",
+      "width": 390,
+      "height": 2374
+    },
+    "thumb": {
+      "src": "/mockups/asklepiy-thumb.svg",
+      "width": 1600,
+      "height": 1000
+    }
+  },
+  "autocast": {
+    "desktop": {
+      "src": "/mockups/autocast-desktop.svg",
+      "width": 1600,
+      "height": 2674
+    },
+    "mobile": {
+      "src": "/mockups/autocast-mobile.svg",
+      "width": 390,
+      "height": 2374
+    },
+    "thumb": {
+      "src": "/mockups/autocast-thumb.svg",
+      "width": 1600,
+      "height": 1000
+    },
+    "hero": {
+      "src": "/mockups/autocast-hero.svg",
+      "width": 2400,
+      "height": 1350
+    },
+    "shots": [
+      {
+        "src": "/mockups/autocast-shot-1.svg",
+        "width": 1600,
+        "height": 1000,
+        "kind": "catalog"
+      },
+      {
+        "src": "/mockups/autocast-shot-2.svg",
+        "width": 1600,
+        "height": 1000,
+        "kind": "importer"
+      },
+      {
+        "src": "/mockups/autocast-shot-3.svg",
+        "width": 1600,
+        "height": 1000,
+        "kind": "warehouse"
+      },
+      {
+        "src": "/mockups/autocast-shot-4.svg",
+        "width": 1600,
+        "height": 1000,
+        "kind": "checkout"
+      },
+      {
+        "src": "/mockups/autocast-shot-5.svg",
+        "width": 1600,
+        "height": 1000,
+        "kind": "analytics"
+      }
+    ]
+  },
+  "flowdesk": {
+    "desktop": {
+      "src": "/mockups/flowdesk-desktop.svg",
+      "width": 1600,
+      "height": 2544
+    },
+    "mobile": {
+      "src": "/mockups/flowdesk-mobile.svg",
+      "width": 390,
+      "height": 2374
+    },
+    "thumb": {
+      "src": "/mockups/flowdesk-thumb.svg",
+      "width": 1600,
+      "height": 1000
+    },
+    "hero": {
+      "src": "/mockups/flowdesk-hero.svg",
+      "width": 2400,
+      "height": 1350
+    },
+    "shots": [
+      {
+        "src": "/mockups/flowdesk-shot-1.svg",
+        "width": 1600,
+        "height": 1000,
+        "kind": "analytics"
+      },
+      {
+        "src": "/mockups/flowdesk-shot-2.svg",
+        "width": 1600,
+        "height": 1000,
+        "kind": "onboarding"
+      },
+      {
+        "src": "/mockups/flowdesk-shot-3.svg",
+        "width": 1600,
+        "height": 1000,
+        "kind": "crm"
+      },
+      {
+        "src": "/mockups/flowdesk-shot-4.svg",
+        "width": 1600,
+        "height": 1000,
+        "kind": "warehouse"
+      }
+    ]
+  },
+  "meridian": {
+    "desktop": {
+      "src": "/mockups/meridian-desktop.svg",
+      "width": 1600,
+      "height": 2870
+    },
+    "mobile": {
+      "src": "/mockups/meridian-mobile.svg",
+      "width": 390,
+      "height": 2374
+    },
+    "thumb": {
+      "src": "/mockups/meridian-thumb.svg",
+      "width": 1600,
+      "height": 1000
+    },
+    "hero": {
+      "src": "/mockups/meridian-hero.svg",
+      "width": 2400,
+      "height": 1350
+    },
+    "shots": [
+      {
+        "src": "/mockups/meridian-shot-1.svg",
+        "width": 1600,
+        "height": 1000,
+        "kind": "landing"
+      },
+      {
+        "src": "/mockups/meridian-shot-2.svg",
+        "width": 1600,
+        "height": 1000,
+        "kind": "crm"
+      },
+      {
+        "src": "/mockups/meridian-shot-3.svg",
+        "width": 1600,
+        "height": 1000,
+        "kind": "analytics"
+      },
+      {
+        "src": "/mockups/meridian-shot-4.svg",
+        "width": 1600,
+        "height": 1000,
+        "kind": "catalog"
+      }
+    ]
+  }
+}
